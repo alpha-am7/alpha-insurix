@@ -10,7 +10,7 @@ Aplicación de escritorio de uso propio desarrollada para la gestión operativa 
 ## Características principales
 - Gestión de clientes, pólizas, renovaciones y control de comisiones.
 - Autenticación multiusuario con roles de administrador y agente.
-- Almacenamiento local con SQLite y respaldos de base de datos.
+- Almacenamiento local con SQLite.
 
 ## Nota sobre el código
 El código fuente y los archivos de base de datos se mantienen de forma privada por ser de uso propio.
