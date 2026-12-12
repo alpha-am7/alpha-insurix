@@ -1,62 +1,63 @@
 # Alpha Insurix
 
-Aplicación de escritorio para Windows que ayuda a un agente de seguros a llevar su operación diaria: clientes, pólizas, renovaciones y comisiones en un solo lugar.
+🇪🇸 [Leer en español](README.es.md)
 
-![Pantalla principal](img/clientes.png)
+A Windows desktop application that helps an insurance agent run their daily work: clients, policies, renewals and commissions in one place.
 
-## Qué problema resuelve
+![Policies screen](img/poliza.png)
 
-Un agente de seguros maneja muchos clientes, cada uno con varias pólizas que vencen en fechas distintas y comisiones que dar seguimiento. Llevar todo en hojas sueltas o en papel hace fácil olvidar una renovación o perder el rastro de una comisión.
+## The problem it solves
 
-Alpha Insurix centraliza esa información en una aplicación local, rápida y sin depender de internet.
+An insurance agent handles many clients, each with several policies that expire on different dates and commissions that need to be tracked. Keeping everything in loose spreadsheets or on paper makes it easy to miss a renewal or lose track of a commission.
 
-## Capturas
+Alpha Insurix brings all of that into a single local, fast application that works without an internet connection.
 
-| Inicio de sesión | Clientes |
+## Screenshots
+
+| First run: administrator account | Clients |
 | --- | --- |
-| ![Inicio de sesión](img/login.png) | ![Clientes](img/clientes.png) |
+| ![First run](img/login.png) | ![Clients](img/clientes.png) |
 
-| Detalle de póliza | Renovaciones |
+| Renewals | Commissions |
 | --- | --- |
-| ![Detalle de póliza](img/poliza.png) | ![Renovaciones](img/renovaciones.png) |
+| ![Renewals](img/renovaciones.png) | ![Commissions](img/comisiones.png) |
 
-![Comisiones](img/comisiones.png)
+*Screenshots use sample data.*
 
-*Las capturas usan datos de ejemplo.*
+## Features
 
-## Funciones
+- Client and policy management.
+- Renewal tracking.
+- Commission tracking.
+- Multi-user access with administrator and agent roles.
+- Automatic daily database backups.
+- Local storage in a SQLite database.
 
-- Gestión de clientes y sus pólizas.
-- Control de renovaciones.
-- Seguimiento de comisiones.
-- Acceso multiusuario con roles de administrador y agente.
-- Almacenamiento local en una base de datos SQLite.
+## How it is built
 
-## Cómo está hecha
+It is a desktop application built with **Electron**: the interface and logic are written in **JavaScript**, and data is stored locally in **SQLite**. Since it does not use a server, the information stays on the user's computer.
 
-Es una aplicación de escritorio construida con **Electron**: la interfaz y la lógica están en **JavaScript**, y los datos se guardan localmente en **SQLite**. Al no usar un servidor, la información permanece en el equipo de quien la usa.
-
-| Capa | Tecnología |
+| Layer | Technology |
 | --- | --- |
-| Aplicación de escritorio | Electron |
-| Lenguaje | JavaScript (Node.js) |
-| Base de datos | SQLite |
-| Plataforma | Windows |
+| Desktop application | Electron |
+| Language | JavaScript (Node.js) |
+| Database | SQLite |
+| Platform | Windows |
 
-## Estado y próximos pasos
+## Status and next steps
 
-Versión actual: **1.1**, en uso.
+Current version: **0.4**, in use.
 
-Lo que sigue:
+Next up:
 
-- Cifrado de la base de datos.
-- Recordatorios de renovación por correo.
-- Recordatorios de renovación por WhatsApp.
+- Database encryption.
+- Renewal reminders by email.
+- Renewal reminders by WhatsApp.
 
-## Sobre el código
+## About the code
 
-El código fuente y los archivos de base de datos se mantienen privados porque es una herramienta de uso propio y maneja información de clientes. Este repositorio documenta lo que hace y cómo está construida.
+The source code and database files are kept private because this is a tool for personal use that handles client information. This repository documents what it does and how it is built.
 
 ---
 
-Autor: Alan Moisés Alfaro Muñoz · [GitHub](https://github.com/alpha-am7)
+Author: Alan Moisés Alfaro Muñoz · [GitHub](https://github.com/alpha-am7)
